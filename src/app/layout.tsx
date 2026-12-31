@@ -5,10 +5,28 @@ import { Header } from "../components/Header";
 import Footer from "@/components/Footer";
 import Script from "next/script";
 import { Toaster } from "sonner";
+import { Exo_2 } from "next/font/google";
+import { IBM_Plex_Sans } from "next/font/google";
 
 export const viewport: Viewport = {
   themeColor: "#0668E1",
 };
+
+
+const exo2 = Exo_2({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800", "900"],
+  variable: "--font-exo2",
+  display: "swap",
+});
+
+const ibmPlexSans = IBM_Plex_Sans({
+  subsets: ["latin"],
+  weight: ["100", "200", "300", "400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-ibm",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.BASE_URl || "https://primethic.com"),
@@ -26,14 +44,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="font-sans">
+    <html lang="en" className={`${exo2.variable} ${ibmPlexSans.variable} font-sans`}>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap"
-          rel="stylesheet"
-        />
         {/* Google Tag Manager */}
         <Script
           id="gtm-head"
@@ -49,7 +61,7 @@ export default function RootLayout({
         </Script>
         {/* End Google Tag Manager */}
       </head>
-      <body className="relative bg-white!">
+      <body className="bg-white relative">
         <Toaster
           position="top-right"
           richColors

@@ -29,7 +29,7 @@ const VARIANT_STYLES: Record<GradientButtonVariant, string> = {
   primary:
     "border-[2px] border-[#0668E1] bg-[linear-gradient(203.87deg,#0075FF_15.37%,#0668E1_84.69%)] text-white hover:shadow-[0_8px_25px_rgba(0,117,255,0.35)] hover:brightness-105",
   outline:
-    "border-[2px] border-[#0668E1] bg-white text-[#0668E1] hover:bg-[#EEF6FF] hover:shadow-[0_8px_25px_rgba(0,117,255,0.35)]",
+    "border-[2px] border-[#0668E1] bg-white text-[#0668E1] hover:bg-[#0668E1] hover:bg-[linear-gradient(270deg,#0075FF_0%,#006AE9_100%)] hover:text-white hover:shadow-[0_8px_25px_rgba(0,117,255,0.35)]",
   white:
     "border-[2px] border-white bg-white text-[#0668E1] hover:bg-[#EEF6FF] hover:shadow-[0_8px_25px_rgba(0,117,255,0.35)]",
   ghostDark:

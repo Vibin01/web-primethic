@@ -157,7 +157,7 @@ const HomePage = () => {
                   <small>Execution no longer matches direction.</small>
                 </div>
               </div>
-              <p className="font-bold">Alignment can weaken even when capability remains.</p>
+              <p className="font-medium">Alignment can weaken even when capability remains.</p>
             </div>
 
             <div className="pe-problem-panel is-active">
@@ -284,21 +284,33 @@ const HomePage = () => {
           <div className="pe-benefit-grid">
             <article className="pe-benefit">
               <div className="pe-symbol" aria-hidden="true">
-                ↔
+                <img
+                  src="/home/icons/Experience.svg"
+                  alt=""
+                  className="size-full object-contain"
+                />
               </div>
               <h3>Seamless Experiences</h3>
               <p>Transitions remain connected as conditions change.</p>
             </article>
             <article className="pe-benefit">
               <div className="pe-symbol" aria-hidden="true">
-                ◎
+                <img
+                  src="/home/icons/decision.svg"
+                  alt=""
+                  className="size-full object-contain"
+                />
               </div>
               <h3>Clear Decisions</h3>
               <p>The path forward remains visible when conditions shift.</p>
             </article>
             <article className="pe-benefit">
               <div className="pe-symbol" aria-hidden="true">
-                ↗
+                <img
+                  src="/home/icons/Outcomes.svg"
+                  alt=""
+                  className="size-full object-contain"
+                />
               </div>
               <h3>Reliable Outcomes</h3>
               <p>Outcomes remain connected to intent through change.</p>

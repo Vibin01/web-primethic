@@ -42,11 +42,17 @@ export default function FooterClient({ children }: { children: ReactNode }) {
           </div>
 
           <div>
-            <h3>Governance &amp; Contact</h3>
-            <a href="mailto:connect@primethic.com">connect@primethic.com</a>
-            <a href="tel:+919499045851">+91 94990 45851</a>
+            <h3>Information</h3>
+            <Link href="/about-us">About us</Link>
             <Link href="/terms-and-condition">Terms &amp; Conditions</Link>
             <Link href="/privacy-policy">Privacy Policy</Link>
+          </div>
+
+          <div>
+            <h3>Contact us</h3>
+            <a href="mailto:hello@connectec.app">
+              Email : hello@connectec.app
+            </a>
           </div>
         </div>
       </div>
