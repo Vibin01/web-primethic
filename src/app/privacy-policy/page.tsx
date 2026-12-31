@@ -476,7 +476,7 @@ export default function page() {
               className="text-[#0668E1]"
             >
               {" "}
-              https://connectec.app.
+              https://primethic.com.
             </Link>
           </p>
           <p className="mb-xs text-xl">

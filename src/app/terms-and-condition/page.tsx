@@ -488,7 +488,7 @@ export default function page() {
           target="_blank"
           className="text-[#0668E1]"
         >
-          https://connectec.app.
+          https://primethic.com.
         </Link>
       </p>
     </div>

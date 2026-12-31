@@ -51,7 +51,7 @@ export default function FooterClient({ children }: { children: ReactNode }) {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Email : connect@primethic.com
+              connect@primethic.com
             </a>
           </div>
         </div>
