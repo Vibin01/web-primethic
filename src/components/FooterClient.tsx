@@ -40,7 +40,6 @@ export default function FooterClient({ children }: { children: ReactNode }) {
 
           <div>
             <h3>Information</h3>
-            <Link href="/about-us">About us</Link>
             <Link href="/terms-and-condition">Terms &amp; Conditions</Link>
             <Link href="/privacy-policy">Privacy Policy</Link>
           </div>

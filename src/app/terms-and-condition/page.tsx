@@ -482,7 +482,7 @@ export default function page() {
       <h2 className="font-semibold text-base mb-sm">19. Contact Information</h2>
       <p className="mb-xs text-xl">
         For any questions regarding these Terms, users may contact PRIMETHIC at{" "}
-        <span className="text-[#0668E1]"> hello@connectec.app</span> or visit{" "}
+        <span className="text-[#0668E1]"> connect@primethic.com</span> or visit{" "}
         <Link
           href={"https://connectec.app"}
           target="_blank"

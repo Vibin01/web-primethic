@@ -402,7 +402,7 @@ export default function page() {
           </ul>
           <p className="mb-xs text-xl">
 
-            Requests may be submitted to hello@connectec.app, subject to appropriate identity verification.
+            Requests may be submitted to connect@primethic.com, subject to appropriate identity verification.
           </p>
         </div>
 
@@ -469,7 +469,7 @@ export default function page() {
           <p className="mb-xs text-xl">
             For questions, concerns, or requests regarding this Privacy Policy,
             you may contact PRIMETHIC at{" "}
-            <span className="text-[#0668E1]">hello@connectec.app</span> or visit
+            <span className="text-[#0668E1]">connect@primethic.com</span> or visit
             <Link
               href={"https://connectec.app"}
               target="_blank"
