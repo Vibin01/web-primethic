@@ -354,7 +354,7 @@ const HomePage = () => {
                 <span>Candidates</span>
               </div>
               <GradientButton
-                text="Visit Connect EC®"
+                text="Visit Connect EC"
                 link="https://connectec.app/"
                 variant="primary"
               />

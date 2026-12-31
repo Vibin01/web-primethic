@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { Menu, X } from "lucide-react";
 
 const NAV_ITEMS = [
   { href: "/#home", label: "Home", id: "home" },
@@ -84,10 +85,15 @@ export const Header = () => {
             id="menu-toggle"
             aria-expanded={isMenuOpen}
             aria-controls="mobile-menu"
+            aria-label={isMenuOpen ? "Close menu" : "Open menu"}
             type="button"
             onClick={() => setIsMenuOpen((prev) => !prev)}
           >
-            {isMenuOpen ? "✕ Close" : "☰ Menu"}
+            {isMenuOpen ? (
+              <X size={24} aria-hidden="true" />
+            ) : (
+              <Menu size={24} aria-hidden="true" />
+            )}
           </button>
         </div>
 

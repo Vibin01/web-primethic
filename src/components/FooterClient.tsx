@@ -50,7 +50,11 @@ export default function FooterClient({ children }: { children: ReactNode }) {
 
           <div>
             <h3>Contact us</h3>
-            <a href="mailto:hello@connectec.app">
+            <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=hello@connectec.app"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Email : hello@connectec.app
             </a>
           </div>

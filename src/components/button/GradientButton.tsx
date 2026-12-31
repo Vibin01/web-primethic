@@ -62,6 +62,18 @@ export const GradientButton = ({
   const isAnchorLink = Boolean(link && link.startsWith("#"));
   const isInternalLink = Boolean(link && link.startsWith("/"));
   const isPlayStoreLink = Boolean(link && link.includes("play.google.com"));
+  const isEmployerDashboard = Boolean(
+    link && link.includes("employer.connectec.app")
+  );
+  const isExternalWebsite = Boolean(
+    link &&
+      !isAnchorLink &&
+      !isInternalLink &&
+      !isPlayStoreLink &&
+      !isEmployerDashboard &&
+      !isCandidate &&
+      !isRecruiter
+  );
 
   const desktopUrl = isCandidate
     ? PLAY_STORE_URL
@@ -97,6 +109,25 @@ export const GradientButton = ({
         </span>
         {renderArrow()}
       </TargetTag>
+    );
+  }
+
+  // Public external websites (e.g. https://connectec.app/) open directly on both mobile & desktop
+  if (isExternalWebsite) {
+    return (
+      <a
+        href={link}
+        target="_blank"
+        rel="noopener noreferrer"
+        id={text}
+        onClick={onClick}
+        className={cn(buttonBaseStyle, className)}
+      >
+        <span className={cn("min-[360px]:whitespace-nowrap", textClassName)}>
+          {text}
+        </span>
+        {renderArrow()}
+      </a>
     );
   }
 
