@@ -45,7 +45,8 @@
   box-sizing: border-box;
 }
 
-.pe-site section[id] {
+.pe-site section[id],
+.pe-site article[id] {
   scroll-margin-top: 72px;
 }
 

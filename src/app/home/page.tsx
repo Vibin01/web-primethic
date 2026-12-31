@@ -385,7 +385,7 @@ const HomePage = () => {
                 through continuity, coherence, and coordination.
               </p>
             </article>
-            <article className="pe-vision-card">
+            <article id="mission" className="pe-vision-card">
               <span className="text-lg font-bold uppercase tracking-widest text-[#0668E1]">MISSION</span>
               <h3>Bridge Aspiration and Achievement.</h3>
               <p>

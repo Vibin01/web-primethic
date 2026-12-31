@@ -28,15 +28,12 @@ export default function FooterClient({ children }: { children: ReactNode }) {
               Alignment Intelligence systems for coherence, coordination, and
               continuity through change.
             </p>
-            <p>Primethic Private Limited · India · Last updated: December 2026</p>
+            <p>Primethic Private Limited · India</p>
           </div>
 
           <div>
             <h3>Explore</h3>
-            <Link href="/#home">Home</Link>
-            <Link href="/#why-alignment">Why Alignment</Link>
             <Link href="/#framework">Framework</Link>
-            <Link href="/#impact">Impact</Link>
             <Link href="/#solutions">Solutions</Link>
             <Link href="/#vision">Vision &amp; Mission</Link>
           </div>
@@ -51,11 +48,11 @@ export default function FooterClient({ children }: { children: ReactNode }) {
           <div>
             <h3>Contact us</h3>
             <a
-              href="https://mail.google.com/mail/?view=cm&fs=1&to=hello@connectec.app"
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=connect@primethic.com"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Email : hello@connectec.app
+              Email : connect@primethic.com
             </a>
           </div>
         </div>
