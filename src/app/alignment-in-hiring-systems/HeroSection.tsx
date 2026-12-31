@@ -13,7 +13,7 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="w-full bg-white ">
+    <section className="w-full bg-white">
       <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-xl">
         {/* Left Column: Text & CTA */}
         <div className="w-full md:w-[60%]">
@@ -32,12 +32,12 @@ export default function HeroSection() {
           </h1>
 
           {/* Subtitle / Description 1 */}
-          <p className="font-medium text-base text-[#1B1C17] leading-relaxed mb-sm">
+          <p className="font-body font-medium text-base text-[#1B1C17] leading-relaxed mb-sm">
             Systems record progress. People continue responding to changing priorities, expectations and circumstances.
           </p>
 
           {/* Description 2 (Bold highlight) */}
-          <p className="font-bold text-xl text-[#1B1C17] mb-xs">
+          <p className="font-body font-bold text-xl text-[#1B1C17] mb-xs">
             Primethic applies Alignment Continuity to hiring systems.
           </p>
 

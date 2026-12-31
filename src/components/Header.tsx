@@ -1,123 +1,110 @@
 "use client";
+
 import Image from "next/image";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import React, { useEffect, useState } from "react";
-import MobileMenu from "./MobileMenu";
+import { usePathname } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
+
+const NAV_ITEMS = [
+  { href: "/#home", label: "Home", id: "home" },
+  { href: "/#why-alignment", label: "Why Alignment", id: "why-alignment" },
+  { href: "/#framework", label: "Framework", id: "framework" },
+  { href: "/#impact", label: "Impact", id: "impact" },
+  {
+    href: "/#solutions",
+    label: "Solutions",
+    id: "solutions",
+    accent: true,
+  },
+  { href: "/#vision", label: "Vision & Mission", id: "vision" },
+];
 
 export const Header = () => {
-  const [show, setShow] = useState(true);
-  const [lastScrollY, setLastScrollY] = useState(0);
+  const pathname = usePathname();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-
-  const router = useRouter();
-
-  const scrollToSection = (id: string) => {
-    const el = document.getElementById(id);
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth" });
-    }
-  };
+  const toggleRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
-    const controlNavbar = () => {
-      if (window.scrollY > lastScrollY && window.scrollY > 200) {
-        // 👇 user scrolling down
-        setShow(false);
-      } else {
-        // 👇 user scrolling up
-        setShow(true);
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape" && isMenuOpen) {
+        setIsMenuOpen(false);
+        toggleRef.current?.focus();
       }
-      setLastScrollY(window.scrollY);
     };
 
-    window.addEventListener("scroll", controlNavbar);
-    return () => window.removeEventListener("scroll", controlNavbar);
-  }, [lastScrollY]);
+    document.addEventListener("keydown", handleKeyDown);
+    return () => document.removeEventListener("keydown", handleKeyDown);
+  }, [isMenuOpen]);
+
+  const closeMenu = () => setIsMenuOpen(false);
 
   return (
     <>
-      <nav
-        className={`fixed  top-0 left-0 z-10 flex justify-between items-center px-[5%] lg:px-[8%] w-full border-b border-[#D1E5FF] bg-white max-h-[120px]
-       transition-transform duration-300 h-[60px] lg:h-[100px]  ${
-         show
-           ? "translate-y-0      "
-           : "-translate-y-full"
-       }
-      `}
-      >
-        <div className="flex w-1/2">
-          <Link href={"https://primethic.com/"} className="flex items-center gap-2 lg:gap-4" >
-          <Image src="/logo/primethic-logo-blue.svg" alt="Primethic Logo" width={40} height={30} className="w-auto h-[30px] lg:h-[45px]" />
-            <h1 className="text-h3 font-extrabold text-[#0668E1] drop-shadow-[0px_2px_4px_0px_#00000033,0px_0px_2px_0px_#00000033,0px_0px_1px_0px_#00000033]">
-              PRIMETHIC
-            </h1>
+      <header className="pe-head">
+        <div className="pe-head-inner">
+          <Link
+            className="pe-logo"
+            href="/#home"
+            aria-label="PRIMETHIC home"
+            onClick={closeMenu}
+          >
+            <Image
+              src="/logo/primethic-logo-blue.svg"
+              alt=""
+              width={32}
+              height={32}
+              className="h-[28px] w-auto"
+              priority
+            />
+            <span>PRIMETHIC</span>
           </Link>
-        </div>
-        <div className="flex justify-end w-1/2 gap-md text-base font-medium  text-[#1B1C17]">
-          {/* <button
-            id="platform-button"
-            onClick={() => {
-              if (window.location.pathname !== "/") {
-                router.push("/");
-              sessionStorage.setItem("scrollToPlatform", "true");
-              }
-              else {
-                scrollToSection("platform");
-              }
-            }}
-            className="cursor-pointer"
-          >
-            Platform
-          </button>
+
+          <nav className="pe-head-nav" aria-label="Main navigation">
+            {NAV_ITEMS.map((item) => {
+              const isCurrent =
+                (pathname === "/" && item.id === "home") ||
+                (pathname === "/alignment-in-hiring-systems" &&
+                  item.id === "solutions");
+              return (
+                <Link
+                  key={item.id}
+                  href={item.href}
+                  aria-current={isCurrent ? "page" : undefined}
+                  className={item.accent ? "pe-nav-accent" : undefined}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
+          </nav>
+
           <button
-            id="team-button"
-            onClick={() => {
-              if (window.location.pathname !== "/") {
-                router.push("/");
-              sessionStorage.setItem("scrollToTeam", "true");
-              } else {
-                scrollToSection("team");
-              }
-            }}
-            className="cursor-pointer"
+            ref={toggleRef}
+            className="pe-menu-toggle"
+            id="menu-toggle"
+            aria-expanded={isMenuOpen}
+            aria-controls="mobile-menu"
+            type="button"
+            onClick={() => setIsMenuOpen((prev) => !prev)}
           >
-            Team
-          </button> */}
-          <Link href={"/"} className="hidden md:flex font-medium text-base hover:text-[#0668E1]">Home</Link>
-          {/* <button
-           id="mission-button"
-            onClick={() => {
-              if (window.location.pathname !== "/") {
-                router.push("/");
-              sessionStorage.setItem("scrollToMission", "true");
-              } else {
-                scrollToSection("mission");
-              }
-            }}
-            className="hidden md:flex cursor-pointer font-medium text-base hover:text-[#0668E1]"
-          >Vision</button> */}
-           {/* <button
-            id="mission-button"
-            onClick={() => {
-              if (window.location.pathname !== "/") {
-                router.push("/");
-              sessionStorage.setItem("scrollToMission", "true");
-              } else {
-                scrollToSection("mission");
-              }
-            }}
-            className="hidden md:flex cursor-pointer font-medium text-base hover:text-[#0668E1]"
-          >
-            Mission
-          </button> */}
-          <Link  href={"/alignment-in-hiring-systems"} className="hidden md:flex font-medium text-base hover:text-[#0668E1]">Solutions</Link>
-  <MobileMenu
-    isMenuOpen={isMenuOpen}
-    setIsMenuOpen={setIsMenuOpen}
-  />
+            {isMenuOpen ? "✕ Close" : "☰ Menu"}
+          </button>
         </div>
-      </nav>
+
+        <nav
+          id="mobile-menu"
+          className="pe-mobile-menu"
+          aria-label="Mobile navigation"
+          hidden={!isMenuOpen}
+        >
+          {NAV_ITEMS.map((item) => (
+            <Link key={item.id} href={item.href} onClick={closeMenu}>
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+      </header>
+      <div className="pe-head-spacer" aria-hidden="true" />
     </>
   );
 };

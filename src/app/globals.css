@@ -10,7 +10,7 @@
   --font-exo2: 'Exo 2', sans-serif;
   --font-ibm: 'IBM Plex Sans', sans-serif;
   --font-ibm-plex-sans: 'IBM Plex Sans', sans-serif;
-  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'IBM Plex Sans', sans-serif;
   --width: 1280;
   --background: oklch(1 0 0);
   --foreground: oklch(0.145 0 0);
@@ -91,109 +91,132 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
+
 @theme {
   --color-primary: #0668E1;
- --font-heading: var(--font-exo2);
+  --font-heading: var(--font-exo2);
   --font-body: var(--font-ibm-plex-sans);
-  
-  --text-h1: clamp(25px, calc(52 / var(--width) * 100vw), 180px);       /* 56 */
---text-h2: clamp(21px, calc(36 / var(--width) * 100vw), 150px);        
---text-h3: clamp(21px, calc(32 / var(--width) * 100vw), 130px);         
---text-h4: clamp(21px, calc(26 / var(--width) * 100vw), 120px);        
---text-h5: clamp(17px, calc(20 / var(--width) * 100vw), 100px);       
---text-h6: clamp(17px, calc(18 / var(--width) * 100vw), 90px); /* 20 */
---text-base: clamp(16px, calc(16 / var(--width) * 100vw), 60px); /* 18 */
---text-xl: clamp(14px, calc(14 / var(--width) * 100vw), 80px);      /* 16 */
---text-lg: clamp(11px, calc(12 / var(--width) * 100vw), 70px);              /* 14 */
+
+  --tracking-widest: 0.04em;
+  --tracking-wider: 0.025em;
+  --tracking-wide: 0.015em;
+
+  --text-h1: clamp(26px, calc(56.5 / 1920 * 100vw), 56.5px);
+  /* 54 */
+  --text-h2: clamp(22px, calc(44.5 / 1920 * 100vw), 44.5px);
+  --text-h3: clamp(20px, calc(36.5 / 1920 * 100vw), 36.5px);
+  --text-h4: clamp(19px, calc(30.5 / 1920 * 100vw), 30.5px);
+  --text-h5: clamp(17px, calc(24.5 / 1920 * 100vw), 24.5px);
+  --text-h6: clamp(16px, calc(22.5 / 1920 * 100vw), 22.5px);
+  /* 20 */
+  --text-base: clamp(14px, calc(20.5 / 1920 * 100vw), 20.5px);
+  /* 18 */
+  --text-xl: clamp(12px, calc(18.5 / 1920 * 100vw), 18.5px);
+  /* 16 */
+  --text-lg: clamp(11px, calc(16.5 / 1920 * 100vw), 16.5px);
+  /* 14 */
+  --text-sm: clamp(9.5px, calc(14.5 / 1920 * 100vw), 14.5px);
+  /* 12 */
+  --text-xs: clamp(8px, calc(12 / 1920 * 100vw), 12px);
 
 
---text-md: clamp(10px, calc(12 / var(--width) * 100vw), 65px); 
---text-sm: clamp(8px, calc(10 / var(--width) * 100vw), 55px);     
 
+  --spacing-iconsize-sm: clamp(16px, calc(24 / 1920 * 100vw), 24px);
+  --spacing-iconsize-md: clamp(24px, calc(42 / 1920 * 100vw), 42px);
+  --spacing-iconsize-lg: clamp(28px, calc(54 / 1920 * 100vw), 54px);
+  --spacing-iconsize-xl: clamp(32px, calc(58 / 1920 * 100vw), 58px);
+  --spacing-iconsize-2xl: clamp(36px, calc(72 / 1920 * 100vw), 72px);
 
+  --spacing-img-lg: clamp(36px, calc(72 / 1920 * 100vw), 72px);
 
-  --spacing-iconsize-sm: clamp(17px, calc(20 / var(--width) * 100vw), 40px);
-  --spacing-iconsize-md: clamp(24px, calc(36 / var(--width) * 100vw), 80px);
-  --spacing-iconsize-lg: clamp(26px, calc(46 / var(--width) * 100vw), 100px);
-  --spacing-iconsize-xl: clamp(28px, calc(48 / var(--width) * 100vw), 120px);
-  --spacing-iconsize-2xl:clamp(30px, calc(60 / var(--width) * 100vw), 160px);
+  --spacing-xs: clamp(5px, calc(10 / 1920 * 100vw), 10px);
+  --spacing-sm: clamp(8px, calc(16 / 1920 * 100vw), 16px);
+  --spacing-md: clamp(12px, calc(24 / 1920 * 100vw), 24px);
+  --spacing-lg: clamp(16px, calc(34 / 1920 * 100vw), 34px);
+  --spacing-xl: clamp(20px, calc(44 / 1920 * 100vw), 44px);
 
-  --spacing-img-lg: clamp(32px, calc(60 / var(--width) * 100vw), 150px);
-  
-  --spacing-xs:clamp(6px, calc(8 / var(--width) * 100vw), 44px);
-  --spacing-sm:clamp(9px, calc(13 / var(--width) * 100vw), 62px);
-  --spacing-md:clamp(14px, calc(20 / var(--width) * 100vw), 70px);
-  --spacing-lg:clamp(24px, calc(28 / var(--width) * 100vw), 84px);
-  --spacing-xl:clamp(28px, calc(36 / var(--width) * 100vw), 104px);
+  --spacing-btn-h: clamp(42px, calc(60 / 1920 * 100vw), 60px);
 
-  --spacing-btn-h: clamp(44px, calc(56 / var(--width) * 100vw), 100px);
+  --spacing-div-xl: 6%;
 
-  --spacing-div-xl:6%;
-
-  --spacing-gap-xs:0.5%;
-  --spacing-gap-sm:1%;
-  --spacing-gap-md:2%;
-  --spacing-gap-lg:3%;
-  --spacing-gap-xl:4%;
-  --spacing-gap-2xl:5%;
+  --spacing-gap-xs: 0.5%;
+  --spacing-gap-sm: 1%;
+  --spacing-gap-md: 2%;
+  --spacing-gap-lg: 3%;
+  --spacing-gap-xl: 4%;
+  --spacing-gap-2xl: 5%;
 
   --shadow-mobile-mini: 1px 2px 10px 2px #0668E11A;
   --shadow-web-mini: 1px 2px 10px 2px #0668E11A;
   --shadow-web-small: 0px 0px 40px 5px #0668E11A;
---shadow-mobile-small: 0px 2px 10px 2px #0668E10D;
+  --shadow-mobile-small: 0px 2px 10px 2px #0668E10D;
   --shadow-mobile-medium: 0px 2px 20px 2px #0668E10D;
   --shadow-web-medium: 0px 4px 40px 5px #0668E11A;
 
   --shadow-lg: 5px 6px 16px 0px #0668E10A, 18px 23px 29px 0px #0668E108, 41px 51px 39px 0px #0668E105, 72px 91px 46px 0px #0668E103, 113px 142px 51px 0px #0668E100;
   /* -2px 2px 6px 0px #0668E10F, -8px 7px 11px 0px #0668E10D, -18px 16px 15px 0px #0668E108, -32px 29px 17px 0px #0668E103, -51px 45px 19px 0px #0668E100; */
 
-  --radius-xl: clamp(24px, calc(32 / var(--width) * 100vw), 48px); /* 32 */
-  --radius-lg: clamp(16px, calc(24 / var(--width) * 100vw), 36px); /* 24 */
-  --radius-md: clamp(12px, calc(16 / var(--width) * 100vw), 26px); /* 16 */
-  --radius-sm: clamp(8px, calc(12 / var(--width) * 100vw), 22px); /* 12 */
-  --radius-xs:clamp(4px, calc(8 / var(--width) * 100vw), 12px); /* 8 icon */
+
+  --radius-xl: clamp(24px, calc(32 / 1920 * 100vw), 32px);
+  /* 32 */
+  --radius-lg: clamp(16px, calc(24 / 1920 * 100vw), 24px);
+  /* 24 */
+  --radius-md: clamp(12px, calc(16 / 1920 * 100vw), 16px);
+  /* 16 */
+  --radius-sm: clamp(8px, calc(12 / 1920 * 100vw), 12px);
+  /* 12 */
+  --radius-xs: clamp(4px, calc(8 / 1920 * 100vw), 8px);
+  /* 8 icon */
 
 
 }
 
 @layer base {
 
-  html,body {
+  html,
+  body {
     @apply bg-white text-[#1B1C17] !overflow-x-hidden !m-0 !p-0;
+    scroll-behavior: smooth;
   }
 
-  h3, h4, h5, h6 , body, .exo-2 {
-    font-family: var(--font-ibm), sans-serif;
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  body {
+    font-family: var(--font-ibm-plex-sans), sans-serif;
+    font-weight: 500;
   }
 
-  h1, h2, .exo-2 {
+  h1,
+  h2 {
     font-family: var(--font-exo2), sans-serif;
   }
+
   * {
     @apply border-border outline-ring/50;
 
   }
+
   body {
     @apply bg-background text-foreground;
 
   }
-  html {
-    @apply font-sans;
 
-  }
 }
 
 body {
-  box-shadow: 0px 4px 6px -3px #0000000D;  
+  box-shadow: 0px 4px 6px -3px #0000000D;
 }
 
 .scrollbar-hidden {
-  scrollbar-width: none; 
-  -ms-overflow-style: none; 
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 .scrollbar-hidden::-webkit-scrollbar {
-  display: none; 
+  display: none;
 }
 
 .dark {

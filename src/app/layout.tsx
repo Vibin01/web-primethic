@@ -1,14 +1,20 @@
-import type { Metadata } from "next";
-import "./globals.css";
+import type { Metadata, Viewport } from "next";
+import "./globals.css"; // cache bust
+import "./home/alignment-theme.css";
 import { Header } from "../components/Header";
 import Footer from "@/components/Footer";
 import Script from "next/script";
 import { Toaster } from "sonner";
 
+export const viewport: Viewport = {
+  themeColor: "#0668E1",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.BASE_URl || "https://primethic.com"),
-  title: "Alignment Intelligence Systems | PRIMETHIC",
-  description: "Alignment intelligence systems ensure decisions, execution, and outcomes stay consistent under real-world conditions.",
+  title: "PRIMETHIC — Alignment Intelligence | From Aspiration to Achievement",
+  description:
+    "PRIMETHIC builds Alignment Intelligence systems where coherence, coordination, and continuity hold under real-world change.",
   icons: {
     icon: "/favicon.jpeg",
   },

@@ -3,7 +3,7 @@ import React from "react";
 const actorCards = [
   {
     avatar: "/solutions/icons/employer-icon.svg",
-    title: "Hiring Targets",
+    title: "Hiring Strategy",
     description:
       "Keep priorities, capacity, execution and outcomes connected to operating reality.",
     isElevated: false,
@@ -11,7 +11,7 @@ const actorCards = [
 
   {
     avatar: "/solutions/icons/recruiter-icon.svg",
-    title: "Hiring Delivery",
+    title: "Talent Acquisition",
     description:
       "Keep coordination, participation, feedback and commitment moving across hiring stages.",
     isElevated: true,

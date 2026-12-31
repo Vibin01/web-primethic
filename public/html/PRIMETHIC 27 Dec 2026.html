@@ -1,0 +1,914 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f1d33">
+<meta name="description" content="PRIMETHIC builds Alignment Intelligence systems where coherence, coordination, and continuity hold under real-world change.">
+<title>PRIMETHIC — Alignment Intelligence | From Aspiration to Achievement</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0668e1;--navy:#0f1d33;--ink:#162943;--muted:#5d718a;--line:#d9e5f3;--soft:#f5f9ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.55 'IBM Plex Sans',sans-serif}
+button{cursor:pointer;font:inherit}
+button:focus-visible,a:focus-visible{outline:3px solid #7dbaff;outline-offset:3px}
+h1,h2,h3,.logo{font-family:'Exo 2',sans-serif}
+a{color:inherit}
+
+/* Header */
+.site-head{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 5px 20px #12274609}
+.head-inner{max-width:1220px;margin:auto;min-height:70px;display:flex;align-items:center;justify-content:space-between;padding:12px 25px;gap:16px}
+.logo{color:var(--blue);font-size:27px;font-weight:800;text-decoration:none;letter-spacing:-.5px}
+.head-nav{display:flex;align-items:center;gap:5px}
+.head-nav a{font-size:13px;font-weight:700;text-decoration:none;color:#3e5672;padding:10px 13px;border-radius:10px;white-space:nowrap}
+.head-nav a:hover,.head-nav a[aria-current]{color:var(--blue);background:#edf5ff}
+.head-nav .nav-accent{background:#eef5ff;color:#085ec4;border:1px solid #cfe0f5;margin-left:6px;padding:9px 14px}
+.menu-toggle{display:none;background:#eaf3ff;color:#0a56aa;border:1px solid #c9def8;border-radius:10px;padding:9px 12px;font-weight:700}
+.mobile-menu{display:none;background:#fff;border-top:1px solid var(--line);padding:12px 24px 18px}
+.mobile-menu a{display:block;text-decoration:none;padding:12px 6px;color:#264765;font-weight:650;border-bottom:1px solid #edf2fa}
+.mobile-menu a:last-child{border-bottom:0}
+.mobile-menu[hidden]{display:none!important}
+
+/* Hero */
+.hero-home{position:relative;padding:clamp(64px,8vw,106px) 24px 72px;overflow:hidden;background:radial-gradient(circle at 83% 28%,#d9ebff 0%,transparent 35%),linear-gradient(135deg,#fff 30%,#f1f7ff);border-bottom:1px solid #e1eaf6}
+.hero-grid{max-width:1216px;margin:auto;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(28px,6vw,76px);align-items:center}
+.overline,.tag{color:#0962c8;letter-spacing:.13em;font-size:11px;text-transform:uppercase;font-weight:800}
+.hero-home h1{font-size:clamp(42px,5.6vw,68px);line-height:1.07;letter-spacing:-.04em;margin:14px 0 20px}
+.hero-home h1 span{color:var(--blue)}
+.hero-lead{font-size:clamp(18px,2vw,22px);color:#324c67;line-height:1.5;max-width:560px;margin:0 0 18px}
+.hero-sub{color:var(--muted);font-size:15px;max-width:530px;margin:0 0 24px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn-main,.btn-outline{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;gap:8px;padding:13px 20px;border-radius:11px;font-weight:750;font-size:14px}
+.btn-main{background:var(--blue);color:#fff;box-shadow:0 12px 26px #0668e12d}
+.btn-main:hover{background:#0356ba}
+.btn-outline{border:1px solid #b9d0eb;background:#fff;color:#155ba8}
+.btn-outline:hover{background:#eaf3ff}
+.hero-below{margin-top:16px;font-size:12.5px;color:#57708a}
+.hero-visual{background:var(--navy);border:1px solid #304966;border-radius:26px;min-height:388px;padding:27px;box-shadow:0 30px 55px #163f7031;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}
+.hero-visual:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 55% 48%,#276bb24a,transparent 51%),linear-gradient(90deg,#ffffff08 1px,transparent 1px),linear-gradient(#ffffff08 1px,transparent 1px);background-size:auto,39px 39px,39px 39px}
+.hero-visual>*{position:relative}
+.v-tag{color:#9fd0ff;font-size:11px;letter-spacing:.13em;font-weight:800}
+.route-graphic{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;align-items:center;margin:24px 0}
+.route-graphic div{border:1px solid #52789f;border-radius:12px;background:#203d60;padding:14px 7px;text-align:center;color:#fff;font:700 clamp(12px,1.35vw,17px) 'Exo 2',sans-serif}
+.route-graphic .route-mid{background:#0868da;border-color:#80b8fb}
+.route-graphic span{font-size:20px;color:#8ebdf3}
+.hero-visual strong{display:block;font:700 24px/1.2 'Exo 2',sans-serif;color:#fff;max-width:380px}
+.hero-visual p{color:#c5d8ed;margin:8px 0 0;font-size:14px;max-width:400px}
+
+/* Sections */
+.section{padding:clamp(60px,7vw,92px) 24px}
+.section-container{max-width:1216px;margin:auto}
+.section-heading{max-width:790px;margin:0 auto 34px;text-align:center}
+.section-heading h2{font-size:clamp(31px,4vw,46px);line-height:1.12;letter-spacing:-.03em;margin:10px 0 12px}
+.section-heading h2 span{color:var(--blue)}
+.section-heading p{color:var(--muted);font-size:16px;margin:0}
+.surface{background:var(--soft)}
+.dark-section{background:var(--navy);color:#fff}
+.dark-section .section-heading .tag{color:#99caff}
+.dark-section .section-heading p{color:#c5d7eb}
+.dark-section .section-heading h2 span{color:#8fc3ff}
+
+/* Three System Pillars */
+.pillars-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:28px}
+.pillar-card{border:1px solid var(--line);background:#fff;border-radius:18px;padding:24px}
+.pillar-card .num{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--blue)}
+.pillar-card h3{font-size:22px;margin:10px 0 6px}
+.pillar-card p{font-size:14px;color:var(--muted);margin:0}
+
+/* Problem columns */
+.problem-columns{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.problem-panel{padding:30px;border:1px solid #d6e5f4;background:#fff;border-radius:22px}
+.problem-panel.active{background:#112944;color:#fff;border-color:#254f7b}
+.problem-panel.active .tag{color:#9bcaff}
+.problem-panel h3{font-size:26px;margin:10px 0 16px;line-height:1.2}
+.problem-panel p{font-size:14.5px;color:#61758e;margin:14px 0 0}
+.problem-panel.active p{color:#d0e1f1}
+.problem-row{display:flex;gap:13px;align-items:flex-start;border-top:1px solid #e2ebf5;padding:14px 0}
+.problem-panel.active .problem-row{border-color:#36526f}
+.problem-row span{font:800 12px 'Exo 2';color:var(--blue);margin-top:3px}
+.problem-panel.active .problem-row span{color:#8cc4ff}
+.problem-row strong{font-size:15px}
+.problem-row small{display:block;color:#61758e;font-size:13px;margin-top:2px}
+.problem-panel.active .problem-row small{color:#b8cce2}
+
+/* Widget section */
+.widget-section{background:#f4f8fe;border-block:1px solid #dfeafa}
+.widget-wrap{max-width:1216px;margin:auto}
+.widget-intro{text-align:center;margin:0 auto 26px;max-width:770px}
+.widget-intro h2{font-size:clamp(31px,4vw,46px);margin:8px 0 10px;line-height:1.13}
+.widget-intro h2 span{color:var(--blue)}
+.widget-intro p{font-size:16px;color:var(--muted);margin:0}
+.widget{background:#fff;border:1px solid #cbdaef;border-radius:24px;overflow:hidden;box-shadow:0 20px 55px #234d7912}
+
+.alignment-layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)}
+.alignment-stage{background:radial-gradient(ellipse at 50% 44%,#214b7c,#10233d 66%,#0a172a);color:#fff;padding:27px;min-width:0}
+.widget-controls{padding-bottom:16px;border-bottom:1px solid #3d5876}
+.widget-control-label{display:block;font-size:10px;font-weight:800;letter-spacing:.11em;color:#a4ceff;margin-bottom:6px;text-transform:uppercase}
+.perspective-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:4px;border:1px solid #416180;border-radius:11px;background:#102843}
+.perspective-tabs button{border:1px solid transparent;border-radius:8px;color:#c5dbf2;background:transparent;font-size:13px;font-weight:700;padding:9px 4px}
+.perspective-tabs button:hover{border-color:#6e9bcc}
+.perspective-tabs button[aria-pressed=true]{color:#fff;background:var(--blue);border-color:#78baff}
+
+.alignment-stage-heading{margin-top:18px}
+.alignment-stage-heading .tag{color:#a4ceff}
+.alignment-stage-heading h3,.alignment-panel h3{font-size:clamp(23px,2.5vw,31px);line-height:1.18;margin:6px 0}
+.alignment-stage-heading p{color:#c4d7eb;font-size:14px;margin:0}
+
+.alignment-triangle{position:relative;width:100%;max-width:510px;aspect-ratio:500/380;margin:18px auto 10px}
+.alignment-triangle svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.triangle-edge{stroke:#587aa0;stroke-width:2.5;stroke-dasharray:6 5;fill:none;opacity:.55;transition:stroke .2s,stroke-width .2s,opacity .2s}
+.triangle-edge.is-active{stroke:#91c7ff;stroke-dasharray:none;stroke-width:3.8;opacity:1}
+.triangle-spoke{stroke:#779dc8;stroke-width:1.4;stroke-dasharray:4 6;fill:none;opacity:.55}
+.individual-link{stroke:#7fd3ff;stroke-width:2.4;stroke-dasharray:5 5;fill:none;opacity:0;transition:opacity .25s}
+.alignment-triangle[data-scale="individual"] .individual-link{opacity:.95}
+
+.actor-node{position:absolute;transform:translate(-50%,-50%);z-index:2;width:34%;min-height:18%;padding:8px 5px;border:1px solid #6b91b8;border-radius:13px;background:#173555;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center;transition:border-color .2s,background .2s,box-shadow .2s}
+.actor-node b{font:700 clamp(13px,1.5vw,19px)/1.12 'Exo 2',sans-serif}
+.actor-node small{font-size:clamp(9.5px,1vw,11.5px);color:#c6dcf5}
+.actor-node[aria-pressed=true]{background:var(--blue);border-color:#b7d9ff;box-shadow:0 0 0 4px #78b9ff32,0 7px 23px #0668e15e}
+.node-top{left:50%;top:17.9%}
+.node-left{left:19%;top:79%}
+.node-right{left:81%;top:79%}
+
+.triangle-center{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);width:25%;aspect-ratio:1;border-radius:50%;background:#122d4e;border:2px solid #92c5ff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 0 7px #73aff21c;text-align:center;padding:6px}
+.triangle-center small{font-size:clamp(7.5px,.8vw,9.5px);color:#b5d7ff;font-weight:700;letter-spacing:.08em}
+.triangle-center strong{font:800 clamp(12px,1.5vw,19px)/1.1 'Exo 2',sans-serif;color:#fff}
+.triangle-center span{font-size:clamp(8px,.85vw,10px);color:#cce1fb;margin-top:2px}
+
+/* Individual connectivity graphic strip */
+.individual-connectivity{display:none;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;margin:4px 0 12px;border:1px solid #4d88c4;border-radius:12px;background:linear-gradient(90deg,#123154,#183f6b);font-size:12px}
+.alignment-triangle[data-scale="individual"] + .individual-connectivity{display:flex}
+.conn-node{flex:1;text-align:center;padding:6px 8px;border-radius:8px;background:#0e2540;border:1px solid #5d95ce;color:#e6f2ff;font-weight:700;font-family:'Exo 2',sans-serif;font-size:12.5px}
+.conn-bridge{color:#8fd0ff;font-weight:800;font-size:12px;letter-spacing:.04em;white-space:nowrap}
+
+.actor-explorer{border:1px solid #436384;background:#102842a8;border-radius:15px;padding:15px;margin:8px 0 14px}
+.explorer-heading{display:flex;justify-content:space-between;gap:9px;align-items:baseline;flex-wrap:wrap;margin-bottom:10px}
+#actor-description{color:#c6dcf5;font-size:12px}
+.element-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.element-tabs button{border:1px solid #527597;background:#193755;color:#e4f1ff;border-radius:9px;padding:10px 4px;font-size:13px;font-weight:700;transition:background .18s,border-color .18s,color .18s,transform .18s,box-shadow .18s}
+.element-tabs button:hover{border-color:#8fc5ff;background:#224b75}
+.element-tabs button.is-selected,.element-tabs button[aria-pressed="true"]{background:#0668e1;border-color:#b7d9ff;color:#fff;box-shadow:0 0 0 2px #78b9ff40,0 4px 14px #0668e166;transform:translateY(-1px)}
+.element-explanation{margin-top:12px;color:#e2efff;font-size:13.5px}
+.element-explanation strong{color:#9fcbff}
+.element-explanation p{display:inline;margin:0 0 0 5px}
+.drift-cue{margin-top:8px;font-size:12px;color:#bdd5f0;border-left:2px solid #78b7ff;padding-left:10px}
+.alignment-definition{border-top:1px solid #385575;padding-top:14px;color:#d6e7fa;font-size:13px;margin:8px 0 0}
+
+.alignment-panel{padding:clamp(22px,3vw,36px);min-width:0;background:#fff}
+.alignment-panel h3{color:#163b64}
+.alignment-panel>p{color:#526b85;font-size:15px;margin:0}
+.alignment-elements{display:grid;gap:9px;margin:18px 0}
+.alignment-element{border:1px solid #d7e5f4;border-radius:12px;padding:12px 15px;background:var(--soft);transition:border-color .18s,background .18s}
+.alignment-element.is-highlighted{border-color:var(--blue);background:#eaf3ff}
+.alignment-element b{display:block;color:#194d86;font:700 17px 'Exo 2',sans-serif}
+.alignment-element small{display:block;color:#526b85;font-size:13px;margin-top:2px}
+.alignment-example{margin-top:18px;border-top:1px solid #d7e5f4;padding-top:16px}
+.alignment-example span,.recovery-box span{display:block;font-size:10px;letter-spacing:.11em;font-weight:800;color:#1761b6;text-transform:uppercase}
+.alignment-example p,.recovery-box p{color:#526b85;font-size:14px;margin:5px 0 0}
+.recovery-box{margin-top:14px;background:#edf5ff;border-left:3px solid var(--blue);padding:11px 14px;border-radius:0 10px 10px 0}
+
+.principle{background:#f3f8ff;border-top:1px solid #d9e5f3;padding:20px 24px;display:flex;justify-content:center;text-align:center;gap:12px;align-items:center;flex-wrap:wrap}
+.principle strong{font:700 16px 'Exo 2',sans-serif;color:#174c82}
+.principle span{font-size:13px;color:#586f88}
+
+/* Impact & Foundation */
+.benefit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.benefit{padding:26px 24px;border:1px solid #39506b;border-radius:18px;background:#182e48}
+.symbol{display:grid;place-items:center;border-radius:12px;width:44px;height:44px;background:#254d76;color:#9dccff;font-size:21px}
+.benefit h3{font-size:22px;color:#fff;margin:15px 0 7px}
+.benefit p{font-size:14px;color:#c6d8ea;margin:0}
+
+.foundation-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.foundation-card{padding:30px;border-radius:20px;background:#fff;border:1px solid var(--line)}
+.foundation-card h3{font-size:26px;margin:10px 0}
+.foundation-card p{font-size:15px;color:var(--muted);margin:0}
+.foundation-card .purpose{font-size:14px;font-weight:650;color:#145bb1;background:#edf5ff;padding:13px 14px;border-radius:12px;margin-top:16px}
+.foundation-card .cue{font-size:12.5px;color:#48627d;margin-top:10px}
+
+/* Solutions (Connect EC lives here) */
+.product-showcase{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+.product-mark{background:var(--navy);min-height:300px;border-radius:25px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;position:relative;overflow:hidden}
+.product-mark:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 70% 35%,#176ddb65,transparent 50%)}
+.product-mark>*{position:relative}
+.product-logo{font:800 clamp(36px,4.2vw,56px) 'Exo 2';letter-spacing:-.03em}
+.product-logo span{color:#85bfff}
+.product-caption{font-size:12px;font-weight:800;color:#a9d1ff;letter-spacing:.12em}
+.product-mark p{font-size:18px;color:#d6e4f5;max-width:350px;margin:0 0 6px}
+.product-copy h2{font-size:clamp(32px,4vw,46px);line-height:1.12;margin:10px 0 14px}
+.product-copy h2 span{color:var(--blue)}
+.product-copy p{font-size:16px;color:var(--muted);margin:0}
+.product-points{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 24px}
+.product-points span{border:1px solid #cfe1f4;color:#1559a5;background:#edf5ff;font-weight:700;font-size:12px;border-radius:40px;padding:7px 12px}
+
+/* Vision & Footer */
+.vision{background:radial-gradient(circle at 50% 0%,#19518f,transparent 45%),var(--navy);color:#fff}
+.vision-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.vision-card{border:1px solid #355677;border-radius:19px;padding:28px;background:#162c47}
+.vision-card .tag{color:#9bcaff}
+.vision-card h3{font-size:24px;margin:10px 0}
+.vision-card p{font-size:16.5px;line-height:1.6;color:#d3e2f1;margin:0}
+
+.site-footer{background:#0a1729;color:#c7d7e9;padding:42px 24px 28px}
+.footer-inner{max-width:1216px;margin:auto}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:30px}
+.footer-brand{font:800 28px 'Exo 2';color:#fff}
+.footer-grid a{display:block;color:#cbd9e9;text-decoration:none;font-size:13px;margin:9px 0}
+.footer-grid a:hover{text-decoration:underline}
+.footer-grid h3{font-size:15px;color:#fff;margin:0 0 10px}
+.footer-grid p{font-size:13px;color:#b7cbe0;max-width:370px;margin:8px 0 0}
+.legal{border-top:1px solid #30455f;margin-top:28px;padding-top:20px;color:#94acc5;font-size:11.5px;line-height:1.6}
+
+@media(max-width:900px){.alignment-layout,.hero-grid,.problem-columns,.product-showcase,.vision-grid,.foundation-grid{grid-template-columns:1fr}.pillars-grid,.benefit-grid{grid-template-columns:1fr}}
+@media(max-width:820px){.head-nav{display:none}.menu-toggle{display:block}.mobile-menu:not([hidden]){display:block}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}.element-tabs,.individual-connectivity{flex-direction:column;grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+/* Highlight the selected actor for Within, connections for Across, and both for Intelligence. */
+.triangle-spoke.is-active{stroke:#91c7ff;stroke-width:3;stroke-dasharray:none;opacity:1}
+
+/* Continuous connections in the alignment triangle */
+.overline{text-transform:none;letter-spacing:.075em;font-size:13px}
+.triangle-edge,.triangle-spoke{stroke-linecap:round;stroke-dasharray:1 8}
+.triangle-edge.is-active,.triangle-spoke.is-active{
+ stroke:#91c7ff;stroke-width:3.5;stroke-dasharray:1 8;stroke-linecap:round;
+ opacity:1;animation:none
+}
+
+.alignment-triangle[data-selected=across] .triangle-edge.is-active{stroke:#86ded4}
+.alignment-triangle[data-selected=intelligence] .triangle-edge.is-active,
+.alignment-triangle[data-selected=intelligence] .triangle-spoke.is-active{stroke:#c6b7ff}
+@media(prefers-reduced-motion:reduce){
+ .triangle-edge.is-active,.triangle-spoke.is-active{animation:none!important;stroke-dashoffset:0}
+}
+
+/* Connected element controls */
+.element-connections{margin-bottom:3px}
+.element-connections .element-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.element-connections .element-tabs button{min-width:0;overflow-wrap:anywhere;position:relative;z-index:1}
+.element-connector{display:block;width:100%;height:18px;overflow:visible;pointer-events:none}
+.element-connector path{fill:none;stroke:#91c7ff;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:1 7;animation:element-flow 3.2s linear infinite}
+@keyframes element-flow{to{stroke-dashoffset:-32}}
+@media(max-width:520px){.element-connections .element-tabs{gap:5px}.element-connections .element-tabs button{font-size:11px;padding:9px 2px}}
+@media(prefers-reduced-motion:reduce){.element-connector path{animation:none;stroke-dashoffset:0}}
+/* Selected question, drift and response */
+.element-explanation .detail-label{display:block;color:#a4ceff;margin-bottom:4px;font-size:10px;letter-spacing:.1em;font-weight:800}
+.alignment-example,.recovery-box{margin-top:16px}
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="head-inner">
+    <a class="logo" href="#home" aria-label="PRIMETHIC home">PRIMETHIC</a>
+    <nav class="head-nav" aria-label="Main navigation">
+      <a href="#home" aria-current="page">Home</a>
+      <a href="#why-alignment">Why Alignment</a>
+      <a href="#framework">Framework</a>
+      <a href="#impact">Impact</a>
+      <a href="#solutions" class="nav-accent">Solutions</a>
+      <a href="#vision">Vision &amp; Mission</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" type="button">☰ Menu</button>
+  </div>
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>
+    <a href="#home">Home</a>
+    <a href="#why-alignment">Why Alignment</a>
+    <a href="#framework">Framework</a>
+    <a href="#impact">Impact</a>
+    <a href="#solutions">Solutions</a>
+    <a href="#vision">Vision &amp; Mission</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero-home">
+    <div class="hero-grid">
+      <div>
+        <span class="overline">Aspire. Align. Achieve.</span>
+        <h1>Alignment <span>Intelligence.</span></h1>
+        <p class="hero-lead">We build systems where alignment holds under real-world conditions.</p>
+        <p class="hero-sub">As conditions change, understanding, intention and action can drift apart. Alignment helps keep them connected as people and systems move toward what they seek to achieve.</p>
+        <div class="cta-row">
+          <a class="btn-main" href="#framework">Explore the Framework ↓</a>
+          <a class="btn-outline" href="#solutions">View Solutions</a>
+        </div>
+        <p class="hero-below">From aspiration to achievement, alignment helps preserve continuity through change.</p>
+      </div>
+      <div class="hero-visual" aria-label="Journey from aspiration toward achievement">
+        <span class="v-tag">THE CONTINUITY CHALLENGE</span>
+        <div class="route-graphic">
+          <div>Aspiration</div><span>→</span><div class="route-mid">Alignment</div><span>→</span><div>Achievement</div>
+        </div>
+        <div>
+          <strong>What carries intent across transitions?</strong>
+          <p>Coherence within participants and coordination across boundaries help keep outcomes connected to intent.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why-alignment" class="section">
+    <div class="section-container">
+      <div class="section-heading">
+        <span class="tag">WHY ALIGNMENT</span>
+        <h2>Alignment preserves continuity as conditions change.</h2>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="pillar-card">
+          <span class="num">01 · CONTINUITY</span>
+          <h3>Connected Transitions</h3>
+          <p>Keep intent and understanding connected across transitions and changing conditions.</p>
+        </article>
+        <article class="pillar-card">
+          <span class="num">02 · COHERENCE</span>
+          <h3>Alignment Within</h3>
+          <p>Keep understanding, intention, and action aligned within each participant.</p>
+        </article>
+        <article class="pillar-card">
+          <span class="num">03 · COORDINATION</span>
+          <h3>Coordinated Action</h3>
+          <p>Keep individuals, teams, and systems moving together around interdependent work.</p>
+        </article>
+      </div>
+
+      <div class="problem-columns">
+        <div class="problem-panel">
+          <span class="tag">WHEN ALIGNMENT WEAKENS</span>
+          <h3>Alignment can weaken even when capability remains.</h3>
+          <div class="problem-row"><span>01</span><div><strong>Clarity fragments</strong><small>Context is lost across transitions.</small></div></div>
+          <div class="problem-row"><span>02</span><div><strong>Decisions drift</strong><small>Choices detach from stated intent.</small></div></div>
+          <div class="problem-row"><span>03</span><div><strong>Actions diverge</strong><small>Execution no longer matches direction.</small></div></div>
+          <p>Alignment can weaken even when capability remains.</p>
+        </div>
+        <div class="problem-panel active">
+          <span class="tag">CONTINUITY IN ACTION</span>
+          <h3>Direction stays connected to intent.</h3>
+          <div class="problem-row"><span>01</span><div><strong>Understanding carries forward</strong><small>Shifts update the shared picture.</small></div></div>
+          <div class="problem-row"><span>02</span><div><strong>Decisions stay coherent</strong><small>Trade-offs reflect current constraints.</small></div></div>
+          <div class="problem-row"><span>03</span><div><strong>Actions stay tied to intent</strong><small>Teams can sustain, redirect, or pause cleanly.</small></div></div>
+          <p>Alignment preserves continuity through change.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section surface">
+    <div class="section-container">
+      <div class="section-heading">
+        <span class="tag">THE FOUNDATION</span>
+        <h2>Begins Within. <span>Continues Across.</span></h2>
+        <p>Alignment begins with coherence within individuals, teams and organizations. It continues through coordination across their interactions. Alignment Intelligence helps recognize change, evaluate its implications and adapt the relationships that sustain continuity.</p>
+      </div>
+      <div class="foundation-grid">
+        <article class="foundation-card">
+          <span class="tag">01 · COHERENCE</span>
+          <h3>Alignment Within</h3>
+          <p>Builds coherence between understanding, intention, and action so direction remains consistent as conditions change.</p>
+          <div class="purpose">Understanding → Intention → Action</div>
+          <p class="cue">Drift cue: acting out of habit after priorities or constraints have changed.</p>
+        </article>
+        <article class="foundation-card">
+          <span class="tag">02 · COORDINATION</span>
+          <h3>Alignment Across</h3>
+          <p>Creates coordination through shared expectations, compatible priorities and connected actions across individuals, teams and systems.</p>
+          <div class="purpose">Expectations · Priorities · Actions</div>
+          <p class="cue">Possible drift: unclear expectations at transitions can cause rework or delays.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="framework" class="section widget-section">
+    <div class="widget-wrap">
+      <div class="widget-intro">
+        <span class="tag">THE FRAMEWORK · INTERACTIVE</span>
+        <h2>Explore Alignment <span>at Every Scale.</span></h2>
+        <p>Explore how Alignment Intelligence supports both foundations as conditions change. Choose a perspective and a scale to see how coherence, coordination and continuity relate.</p>
+      </div>
+
+      <section class="widget alignment-widget" aria-label="Interactive alignment triangle">
+        <div class="alignment-layout">
+          <div class="alignment-stage">
+            <div class="widget-controls">
+              <span class="widget-control-label">ALIGNMENT PERSPECTIVE</span>
+              <div class="perspective-tabs" role="group" aria-label="Alignment perspective">
+                <button type="button" data-perspective="within" aria-pressed="true">Within</button>
+                <button type="button" data-perspective="across" aria-pressed="false">Across</button>
+                <button type="button" data-perspective="intelligence" aria-pressed="false">Intelligence</button>
+              </div>
+            </div>
+
+            <div class="alignment-stage-heading">
+              <span class="tag">ALIGNMENT ACROSS SCALES</span>
+              <h3>One Framework. Every Scale.</h3>
+              <p>Select Individual, Team or Organization on the triangle, then explore the elements below.</p>
+            </div>
+
+            <div class="alignment-triangle" data-selected="within" data-scale="individual">
+              <svg viewBox="0 0 500 380" aria-hidden="true" preserveAspectRatio="none">
+                <path class="triangle-edge" data-edge="top-left" d="M250 68 L95 300"/>
+                <path class="triangle-edge" data-edge="top-right" d="M250 68 L405 300"/>
+                <path class="triangle-edge" data-edge="base" d="M95 300 L405 300"/>
+                <path class="triangle-spoke" data-spoke="individual" d="M250 68 L250 205"/>
+                <path class="triangle-spoke" data-spoke="team" d="M95 300 L250 205"/>
+                <path class="triangle-spoke" data-spoke="organization" d="M405 300 L250 205"/>
+              </svg>
+              <button type="button" class="actor-node node-top" data-scale="individual" aria-pressed="true"><b>Individual</b><small>Personal scale</small></button>
+              <button type="button" class="actor-node node-left" data-scale="team" aria-pressed="false"><b>Team</b><small>Group scale</small></button>
+              <button type="button" class="actor-node node-right" data-scale="organization" aria-pressed="false"><b>Organization</b><small>System scale</small></button>
+              <div class="triangle-center">
+                <small id="triangle-mode">WITHIN</small>
+                <strong id="triangle-outcome">Coherence</strong>
+                <span id="triangle-subtitle">Within active</span>
+              </div>
+            </div>
+
+            <div class="actor-explorer">
+              <div class="explorer-heading">
+                <span class="widget-control-label" id="actor-focus">INDIVIDUAL FOCUS</span>
+                <span id="actor-description"></span>
+              </div>
+              <div class="element-connections">
+                <div class="element-tabs" role="group" aria-label="Explore elements" id="element-tabs"></div>
+                <svg class="element-connector" viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                  <path d="M50 0 V11 H250 V0 M150 0 V11" vector-effect="non-scaling-stroke"/>
+                </svg>
+              </div>
+              <div class="element-explanation" aria-live="polite" aria-atomic="true">
+                <span class="detail-label">EXPLORE</span><strong id="element-name">Understanding</strong>
+                <p id="element-detail"></p>
+              </div>
+            </div>
+
+            <p class="alignment-definition">Alignment is the structural condition that enables behavioural continuity to remain coherent through change.</p>
+          </div>
+
+          <div class="alignment-panel" aria-live="polite" aria-atomic="true">
+            <div class="kicker" id="alignment-context">INDIVIDUAL · WITHIN</div>
+            <h3 id="alignment-title">Internal coherence</h3>
+            <p id="alignment-summary"></p>
+            <div id="alignment-elements" class="alignment-elements"></div>
+            <div class="alignment-example">
+              <span>POSSIBLE DRIFT</span>
+              <p id="drift-cue"></p>
+            </div>
+            <div class="recovery-box">
+              <span>POSSIBLE RESPONSE</span>
+              <p id="alignment-recovery"></p>
+            </div>
+            <div class="alignment-example">
+              <span>ILLUSTRATIVE SITUATION</span>
+              <p id="alignment-example"></p>
+            </div>
+          </div>
+        </div>
+        <div class="principle">
+          <strong>Within → Coherence · Across → Coordination · Intelligence → Continuity</strong>
+          <span>The same relationships can be explored at individual, team and organizational scales.</span>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <section id="impact" class="section dark-section">
+    <div class="section-container">
+      <div class="section-heading">
+        <span class="tag">THE IMPACT</span>
+        <h2>Alignment That Holds <span>Through Change.</span></h2>
+        <p>Alignment helps people and systems maintain continuity, make clear decisions and keep outcomes connected to intent as conditions change.</p>
+      </div>
+      <div class="benefit-grid">
+        <article class="benefit"><div class="symbol">↔</div><h3>Seamless Experiences</h3><p>Transitions remain connected as conditions change.</p></article>
+        <article class="benefit"><div class="symbol">◎</div><h3>Clear Decisions</h3><p>The path forward remains visible when conditions shift.</p></article>
+        <article class="benefit"><div class="symbol">↗</div><h3>Reliable Outcomes</h3><p>Outcomes remain connected to intent through change.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions" class="section">
+    <div class="section-container">
+      <div class="product-showcase">
+        <div class="product-mark">
+          <span class="product-caption">PRIMETHIC · APPLIED SOLUTION</span>
+          <div class="product-logo">Connect <span>EC®</span></div>
+          <div>
+            <p>The Hiring Alignment System™</p>
+            <span class="product-caption">FIRST COMMERCIAL IMPLEMENTATION</span>
+          </div>
+        </div>
+        <div class="product-copy">
+          <span class="tag">SOLUTIONS</span>
+          <h2>Alignment Intelligence. <span>Applied to Hiring.</span></h2>
+          <p>Connect EC® applies Alignment Intelligence to hiring, helping employers, recruiters and candidates keep expectations, decisions and actions connected as hiring conditions change.</p>
+          <div class="product-points"><span>Employers</span><span>Recruiters</span><span>Candidates</span></div>
+          <a class="btn-main" href="https://connectec.app/" target="_blank" rel="noopener noreferrer">Visit Connect EC® ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vision" class="section vision">
+    <div class="section-container">
+      <div class="section-heading">
+        <span class="tag">OUR DIRECTION</span>
+        <h2>Built Around <span>Alignment.</span></h2>
+        <p>Systems designed to preserve coherence, coordination, and continuity through change.</p>
+      </div>
+      <div class="vision-grid">
+        <article class="vision-card">
+          <span class="tag">VISION</span>
+          <h3>A World Aligned Through Change.</h3>
+          <p>A world where individuals, teams, and systems remain aligned through continuity, coherence, and coordination.</p>
+        </article>
+        <article class="vision-card">
+          <span class="tag">MISSION</span>
+          <h3>Bridge Aspiration and Achievement.</h3>
+          <p>To bridge aspiration and achievement by building systems that preserve alignment through change.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">PRIMETHIC</div>
+        <p>Alignment Intelligence systems for coherence, coordination, and continuity through change.</p>
+        <p>Primethic Private Limited · India · Last updated: December 2026</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <a href="#home">Home</a>
+        <a href="#why-alignment">Why Alignment</a>
+        <a href="#framework">Framework</a>
+        <a href="#impact">Impact</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#vision">Vision &amp; Mission</a>
+      </div>
+      <div>
+        <h3>Governance &amp; Contact</h3>
+        <a href="mailto:connect@primethic.com">connect@primethic.com</a>
+        <a href="tel:+919499045851">+91 94990 45851</a>
+        <a href="https://primethic.com/terms-and-condition">Terms &amp; Conditions</a>
+        <a href="https://primethic.com/privacy-policy">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="legal">© 2026 Primethic Private Limited. The original content, frameworks, and visual representations of Alignment Continuity presented on this website are the intellectual property of Primethic Private Limited.</div>
+  </div>
+</footer>
+
+<script>
+(() => {
+  'use strict';
+
+  const RULES = {
+    within: {
+      label: 'WITHIN',
+      outcome: 'Coherence',
+      subtitle: 'Within the selected scale',
+      activeEdges: [],
+      title: 'Internal coherence',
+      summary: 'Understanding, intention, and action remain connected within each participant.',
+      elements: [
+        ['Understanding', 'What is understood about current conditions.'],
+        ['Intention', 'The direction or outcome intended in response to the situation.'],
+        ['Action', 'What is done in practice.']
+      ]
+    },
+    across: {
+      label: 'ACROSS',
+      outcome: 'Coordination',
+      subtitle: 'Across participants',
+      activeEdges: ['top-left', 'top-right', 'base'],
+      title: 'Alignment Across',
+      summary: 'Shared expectations and compatible priorities help coordinate actions across participants.',
+      elements: [
+        ['Expectations', 'Shared clarity on roles and deliverables.'],
+        ['Priorities', 'How participants order competing commitments.'],
+        ['Actions', 'Actions coordinated around shared commitments.']
+      ]
+    },
+    intelligence: {
+      label: 'INTELLIGENCE',
+      outcome: 'Continuity',
+      subtitle: 'Through active adaptation',
+      activeEdges: ['top-left', 'top-right', 'base'],
+      title: 'Continuity through active adaptation',
+      summary: 'Alignment Intelligence recognizes changes within and across participants, evaluates their implications and supports timely adaptation.',
+      elements: [
+        ['Sense', 'Detect changes within and across boundaries.'],
+        ['Evaluate', 'Assess impact on coherence and coordination.'],
+        ['Adapt', 'Adjust intentions, priorities or actions as conditions change.']
+      ]
+    }
+  };
+
+  const SCALES = {
+    individual: { label: 'Individual', desc: 'Personal direction and follow-through' },
+    team: { label: 'Team', desc: 'Shared goals, transitions, and accountability' },
+    organization: { label: 'Organization', desc: 'Strategy, systems, and cross-unit execution' }
+  };
+
+  const QUESTIONS = {
+  "individual": {
+    "within": [
+      "Do I understand the conditions shaping my goal and the choices available to me?",
+      "Does my intention reflect what matters to me under current conditions?",
+      "Does my next action reflect what I intend to achieve?"
+    ],
+    "across": [
+      "Have I clarified what others expect of me and what I expect of them?",
+      "Are my priorities compatible with the commitments I have made to others?",
+      "Do my actions support the shared commitments I have made?"
+    ],
+    "intelligence": [
+      "What changes in my circumstances or relationships need attention?",
+      "How do these changes affect my intentions and commitments?",
+      "What can I adjust to keep my actions connected to what matters?"
+    ]
+  },
+  "team": {
+    "within": [
+      "Does the team share a clear understanding of its goal and current conditions?",
+      "Does the team share a clear intention about what it seeks to achieve?",
+      "Do members’ responsibilities and actions reflect the team’s shared intention?"
+    ],
+    "across": [
+      "Have collaborating teams clarified their expectations at points of transition?",
+      "Are the priorities of collaborating teams compatible with their shared commitments?",
+      "Do teams coordinate their actions when shared timelines or dependencies change?"
+    ],
+    "intelligence": [
+      "Where are changes in capacity or dependencies beginning to affect the team?",
+      "How might these changes affect team coherence and coordination with others?",
+      "Which responsibilities or milestones should change to sustain continuity?"
+    ]
+  },
+  "organization": {
+    "within": [
+      "Do leaders and operating teams share a current understanding of strategic conditions?",
+      "Do operating priorities reflect the organization’s strategic intentions?",
+      "Does execution reflect the commitments the organization has made?"
+    ],
+    "across": [
+      "Have functions and partners clarified expectations for shared delivery?",
+      "Are competing priorities reconciled across functions and partners?",
+      "Do decisions and actions across functions support the organization’s shared direction?"
+    ],
+    "intelligence": [
+      "Which changes in the operating environment could disrupt coherence or coordination?",
+      "How do these changes affect strategic intent and commitments across functions?",
+      "What should change in strategy, priorities, or execution to preserve continuity?"
+    ]
+  }
+};
+
+  const DRIFT = {
+    individual: {
+      within: ['A decision relies on assumptions that no longer hold.', 'A stated goal has no clear next commitment.', 'Daily effort no longer serves the intended goal.'],
+      across: ['Collaborators assume different delivery dates.', 'Personal priorities compete with an agreed commitment.', 'A late update leaves others working from an outdated plan.'],
+      intelligence: ['A change in capacity goes unnoticed until a deadline approaches.', 'The effect of a personal delay on others remains unclear.', 'An old plan continues after its assumptions have changed.']
+    },
+    team: {
+      within: ['Members work from different assumptions about the goal.', 'The team agrees on a goal without agreeing on ownership.', 'Daily tasks diverge from the shared commitment.'],
+      across: ['At a transition, the receiving team lacks the information it needs to continue the work.', 'Dependent teams rank the same work differently.', 'Parallel work creates avoidable rework.'],
+      intelligence: ['A growing blocker is noticed only at the next milestone.', 'The impact of a delay on partner teams goes unexamined.', 'Ownership and milestones remain unchanged as dependencies shift.']
+    },
+    organization: {
+      within: ['Operating teams work from an outdated strategic assumption.', 'Operating mandates conflict with stated strategic intent.', 'Delivery decisions diverge from organizational commitments.'],
+      across: ['Functions interpret shared service expectations differently.', 'Portfolio decisions leave competing unit priorities unresolved.', 'Cross-unit actions undermine a shared delivery commitment.'],
+      intelligence: ['A market shift remains outside strategic reviews.', 'A change is assessed locally without considering other functions.', 'Governance continues to reinforce a plan that no longer fits conditions.']
+    }
+  };
+
+  const EXAMPLES = {
+    individual: {
+      within: {
+        change: 'Available hours drop mid-week while a personal deliverable remains open.'
+      },
+      across: {
+        change: 'A personal delay affects a shared deadline with collaborators.'
+      },
+      intelligence: {
+        change: 'Recurring overload erodes both personal focus and external commitments.'
+      }
+    },
+    team: {
+      within: {
+        change: 'Ownership rotates while the sprint objective stays the same.'
+      },
+      across: {
+        change: 'Upstream delivery slips, straining downstream QA and launch.'
+      },
+      intelligence: {
+        change: 'Vendor constraints alter both team norms and partner timelines.'
+      }
+    },
+    organization: {
+      within: {
+        change: 'Leadership updates strategic priorities while units continue working from earlier plans.'
+      },
+      across: {
+        change: 'Sales, product, and support optimize for conflicting metrics.'
+      },
+      intelligence: {
+        change: 'Regulatory or market shifts disrupt multi-quarter execution.'
+      }
+    }
+  };
+
+  const RESPONSES = {
+  "individual": {
+    "within": [
+      "Review the assumptions behind the goal and update the next step using current information.",
+      "Clarify what matters most and choose a commitment that reflects it.",
+      "Adjust the next action to the time available while keeping the goal in view."
+    ],
+    "across": [
+      "Confirm the expected date and level of support with collaborators.",
+      "Review competing commitments and agree on which work takes priority.",
+      "Share the change early and agree on a revised commitment with collaborators."
+    ],
+    "intelligence": [
+      "Notice changes in capacity before making new commitments.",
+      "Consider which commitments and relationships a delay could affect.",
+      "Review personal priorities and renegotiate commitments that are no longer sustainable."
+    ]
+  },
+  "team": {
+    "within": [
+      "Review the goal and current constraints together so members can work from a shared understanding.",
+      "Agree on the intended outcome and clarify what each member is responsible for.",
+      "Revisit daily responsibilities and connect them to the team’s shared goal."
+    ],
+    "across": [
+      "Confirm what information and decisions the receiving team needs at the next transition.",
+      "Agree on a shared order of work with the teams that depend on it.",
+      "Review the transition together and clarify who will act on each next step."
+    ],
+    "intelligence": [
+      "Review emerging blockers and capacity changes before the next milestone.",
+      "Assess how the delay affects both the team’s work and dependent teams.",
+      "Revise responsibilities or milestones with affected teams and confirm the updated plan."
+    ]
+  },
+  "organization": {
+    "within": [
+      "Review strategic assumptions with leaders and operating teams.",
+      "Connect strategic intentions to operating priorities and decisions.",
+      "Review delivery decisions against the commitments the organization has made."
+    ],
+    "across": [
+      "Clarify shared service expectations with functions and partners.",
+      "Resolve competing portfolio priorities through an explicit discussion of trade-offs.",
+      "Agree on cross-functional actions that support the shared delivery commitment."
+    ],
+    "intelligence": [
+      "Bring emerging market and operating changes into strategic reviews.",
+      "Assess the implications for strategic intent and commitments across functions.",
+      "Adjust strategy or operating decisions with the functions and partners affected."
+    ]
+  }
+};
+
+  let scale = 'individual';
+  let mode = 'within';
+  let elementIndex = 0;
+  const $ = (id) => document.getElementById(id);
+
+  function render() {
+    const rule = RULES[mode];
+    const activeEdges = new Set(rule.activeEdges);
+    const ex = EXAMPLES[scale][mode];
+
+    const triangle = document.querySelector('.alignment-triangle');
+    triangle.dataset.selected = mode;
+    triangle.dataset.scale = scale;
+
+    document.querySelectorAll('[data-spoke]').forEach((el) => {
+      el.classList.toggle('is-active', mode === 'intelligence' || (mode === 'within' && el.dataset.spoke === scale));
+    });
+
+    $('triangle-mode').textContent = rule.label;
+    $('triangle-outcome').textContent = rule.outcome;
+    $('triangle-subtitle').textContent = rule.subtitle;
+
+    document.querySelectorAll('[data-edge]').forEach((el) => {
+      el.classList.toggle('is-active', activeEdges.has(el.dataset.edge));
+    });
+
+    document.querySelectorAll('[data-perspective]').forEach((b) => {
+      b.setAttribute('aria-pressed', String(b.dataset.perspective === mode));
+    });
+    document.querySelectorAll('button[data-scale]').forEach((b) => {
+      b.setAttribute('aria-pressed', String(b.dataset.scale === scale));
+    });
+
+    $('actor-focus').textContent = `${SCALES[scale].label.toUpperCase()} FOCUS`;
+    $('actor-description').textContent = SCALES[scale].desc;
+
+    $('alignment-context').textContent = `${SCALES[scale].label.toUpperCase()} · ${rule.label}`;
+    $('alignment-title').textContent = rule.title;
+    $('alignment-summary').textContent = rule.summary;
+    $('alignment-example').textContent = ex.change;
+    $('alignment-recovery').textContent = RESPONSES[scale][mode][elementIndex];
+
+    const list = $('alignment-elements');
+    list.replaceChildren();
+    rule.elements.forEach(([name, desc], i) => {
+      const row = document.createElement('div');
+      row.className = 'alignment-element' + (i === elementIndex ? ' is-highlighted' : '');
+      row.innerHTML = `<b>${name}</b><small>${desc}</small>`;
+      list.append(row);
+    });
+
+    const tabs = $('element-tabs');
+    tabs.replaceChildren();
+    rule.elements.forEach(([name], i) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.textContent = name;
+      const selected = i === elementIndex;
+      btn.setAttribute('aria-pressed', String(selected));
+      btn.classList.toggle('is-selected', selected);
+      btn.addEventListener('click', () => {
+        elementIndex = i;
+        renderQuestion();
+      });
+      tabs.append(btn);
+    });
+
+    renderQuestion();
+  }
+
+  function renderQuestion() {
+    const rule = RULES[mode];
+    const [name] = rule.elements[elementIndex];
+    $('element-name').textContent = name;
+    $('element-detail').textContent = QUESTIONS[scale][mode][elementIndex];
+    $('drift-cue').textContent = DRIFT[scale][mode][elementIndex];
+    $('alignment-recovery').textContent = RESPONSES[scale][mode][elementIndex];
+
+    const tabs = Array.from($('element-tabs').children);
+    tabs.forEach((btn, i) => {
+      const selected = i === elementIndex;
+      btn.setAttribute('aria-pressed', String(selected));
+      btn.classList.toggle('is-selected', selected);
+    });
+
+    const rows = Array.from($('alignment-elements').children);
+    rows.forEach((row, i) => {
+      row.classList.toggle('is-highlighted', i === elementIndex);
+    });
+  }
+
+  document.querySelectorAll('[data-perspective]').forEach((b) => {
+    b.addEventListener('click', () => {
+      mode = b.dataset.perspective;
+      elementIndex = 0;
+      render();
+    });
+  });
+
+  document.querySelectorAll('button[data-scale]').forEach((b) => {
+    b.addEventListener('click', () => {
+      scale = b.dataset.scale;
+      render();
+    });
+  });
+
+  const toggle = $('menu-toggle');
+  const nav = $('mobile-menu');
+  toggle.addEventListener('click', () => {
+    const open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
+    toggle.textContent = open ? '☰ Menu' : '✕ Close';
+    nav.hidden = open;
+  });
+  nav.querySelectorAll('a').forEach((a) => {
+    a.addEventListener('click', () => {
+      nav.hidden = true;
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = '☰ Menu';
+    });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !nav.hidden) {
+      nav.hidden = true;
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = '☰ Menu';
+      toggle.focus();
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

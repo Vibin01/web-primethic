@@ -98,7 +98,7 @@ export default function AlignmentContinuitySection() {
               Connect EC does not replace human judgement. It gives human judgement earlier visibility, clearer direction and greater intervention time.
             </p>
 
-            <GradientButton text="Experience Connect EC" className="!px-20" link="https://connectec.app/" />
+            <GradientButton text="Experience Connect EC" className="!px-16" link="https://connectec.app/" />
           </div>
         </div>
 
